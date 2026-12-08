@@ -1,0 +1,63 @@
+{
+  "dataset": "Concrete Compressive Strength",
+  "option": "E",
+  "model": "Random Forest",
+  "release_decision": "GO WITH CONDITIONS",
+  "intended_use": "Educational and exploratory analysis only",
+  "deployment_conditions": [
+    "Use predictions only for educational or exploratory analysis.",
+    "Require qualified engineering review before any real-world decision.",
+    "Collect representative data and validate accuracy and range coverage before expanding use."
+  ],
+  "open_issues": [
+    "Hist Gradient Boosting has the lowest validation RMSE, but Phase 3 selected Random Forest. Model selection remains unchanged.",
+    "Test prediction-range coverage was below the nominal 80% target.",
+    "Performance varied across cement-quantity segments."
+  ],
+  "training_and_validation_rows": 824,
+  "input_columns": [
+    "Cement",
+    "Blast Furnace Slag",
+    "Fly Ash",
+    "Water",
+    "Superplasticizer",
+    "Coarse Aggregate",
+    "Fine Aggregate",
+    "Age"
+  ],
+  "bias_factor": 1.0149000101855907,
+  "range_half_width_pct": 20.19230110558707,
+  "model_sha256": "f4cee9ad6576d0e0d151a5b4aa76ed7a88650d9cbd2559acef77c25d2e2b2826",
+  "checks": {
+    "model_checksum": "PASS",
+    "helper_checksum": "PASS",
+    "prediction_parity": "PASS",
+    "golden_set": "PASS",
+    "input_validation": "PASS",
+    "batch_predictions": "PASS",
+    "api_smoke_test": "PASS"
+  },
+  "parity_max_difference_mpa": 0.0,
+  "bad_demo_rows_rejected": 4,
+  "demo_rows_total": 5,
+  "api_endpoints": [
+    "/health",
+    "/predict"
+  ],
+  "api_endpoint_count": 2,
+  "deployment_file_count": 11,
+  "deployment_files": [
+    "app.py",
+    "batch_predict.py",
+    "batch_predictions.csv",
+    "concrete_helpers.py",
+    "concrete_model.joblib",
+    "concrete_serving.py",
+    "config.json",
+    "golden_predictions.json",
+    "release_record.json",
+    "requirements.txt",
+    "sample_input.csv"
+  ],
+  "test_evaluations": 1
+}

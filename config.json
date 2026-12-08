@@ -1,0 +1,30 @@
+{
+  "dataset": "Concrete Compressive Strength",
+  "option": "E",
+  "task": "regression",
+  "model_name": "Random Forest",
+  "model_file": "concrete_model.joblib",
+  "model_sha256": "f4cee9ad6576d0e0d151a5b4aa76ed7a88650d9cbd2559acef77c25d2e2b2826",
+  "helper_file": "concrete_helpers.py",
+  "helper_sha256": "c079ae7e90e14972dec3aaf14cdc71b0e8a92242d47674085183c4878b7e867d",
+  "input_columns": [
+    "Cement",
+    "Blast Furnace Slag",
+    "Fly Ash",
+    "Water",
+    "Superplasticizer",
+    "Coarse Aggregate",
+    "Fine Aggregate",
+    "Age"
+  ],
+  "target_units": "MPa",
+  "bias_factor": 1.0149000101855907,
+  "range_half_width": 0.2019230110558707,
+  "decision": "GO WITH CONDITIONS",
+  "conditions": [
+    "Use predictions only for educational or exploratory analysis.",
+    "Require qualified engineering review before any real-world decision.",
+    "Collect representative data and validate accuracy and range coverage before expanding use."
+  ],
+  "intended_use": "Educational and exploratory analysis only"
+}

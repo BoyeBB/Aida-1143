@@ -1,0 +1,92 @@
+[
+  {
+    "input": {
+      "Cement": 540.0,
+      "Blast Furnace Slag": 0.0,
+      "Fly Ash": 0.0,
+      "Water": 173.0,
+      "Superplasticizer": 0.0,
+      "Coarse Aggregate": 1125.0,
+      "Fine Aggregate": 613.0,
+      "Age": 28.0
+    },
+    "expected": {
+      "predicted_strength_mpa": 65.87467315612182,
+      "range_lower_mpa": 52.57306080011636,
+      "range_upper_mpa": 79.17628551212728,
+      "intended_use": "Educational and exploratory analysis only"
+    }
+  },
+  {
+    "input": {
+      "Cement": 181.4,
+      "Blast Furnace Slag": 0.0,
+      "Fly Ash": 167.0,
+      "Water": 169.6,
+      "Superplasticizer": 7.6,
+      "Coarse Aggregate": 1055.6,
+      "Fine Aggregate": 777.8,
+      "Age": 28.0
+    },
+    "expected": {
+      "predicted_strength_mpa": 25.8200711591316,
+      "range_lower_mpa": 20.6064046450029,
+      "range_upper_mpa": 31.0337376732603,
+      "intended_use": "Educational and exploratory analysis only"
+    }
+  },
+  {
+    "input": {
+      "Cement": 246.8,
+      "Blast Furnace Slag": 0.0,
+      "Fly Ash": 125.1,
+      "Water": 143.3,
+      "Superplasticizer": 12.0,
+      "Coarse Aggregate": 1086.8,
+      "Fine Aggregate": 800.9,
+      "Age": 3.0
+    },
+    "expected": {
+      "predicted_strength_mpa": 22.063520261430654,
+      "range_lower_mpa": 17.608387815750362,
+      "range_upper_mpa": 26.518652707110945,
+      "intended_use": "Educational and exploratory analysis only"
+    }
+  },
+  {
+    "input": {
+      "Cement": 359.0,
+      "Blast Furnace Slag": 19.0,
+      "Fly Ash": 141.0,
+      "Water": 154.0,
+      "Superplasticizer": 10.9,
+      "Coarse Aggregate": 942.0,
+      "Fine Aggregate": 801.0,
+      "Age": 3.0
+    },
+    "expected": {
+      "predicted_strength_mpa": 25.494826152867436,
+      "range_lower_mpa": 20.346834089734482,
+      "range_upper_mpa": 30.64281821600039,
+      "intended_use": "Educational and exploratory analysis only"
+    }
+  },
+  {
+    "input": {
+      "Cement": 350.0,
+      "Blast Furnace Slag": 0.0,
+      "Fly Ash": 0.0,
+      "Water": 203.0,
+      "Superplasticizer": 0.0,
+      "Coarse Aggregate": 974.0,
+      "Fine Aggregate": 775.0,
+      "Age": 180.0
+    },
+    "expected": {
+      "predicted_strength_mpa": 34.29117090414798,
+      "range_lower_mpa": 27.366994422550956,
+      "range_upper_mpa": 41.215347385745005,
+      "intended_use": "Educational and exploratory analysis only"
+    }
+  }
+]
